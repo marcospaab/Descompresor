@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unzipper</string>
+    <string name="select_file">Select File</string>
+    <string name="unzip">Unzip</string>
+    <string name="file_none">File: None</string>
+    <string name="title">File Unzipper</string>
+    <string name="select_file_title">Select a compressed file</string>
+    <string name="unsupported_format">Format not supported yet: .%1$s</string>
+    <string name="select_file_first">Select a file first</string>
+    <string name="unzip_success">Unzipped to: %1$s</string>
+    <string name="unzip_error">Error unzipping: %1$s</string>
+    <string name="file_selected">File: %1$s</string>
+</resources>

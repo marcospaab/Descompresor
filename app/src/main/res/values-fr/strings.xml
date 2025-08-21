@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Décompresseur</string>
+    <string name="select_file">Sélectionner un fichier</string>
+    <string name="unzip">Décompresser</string>
+    <string name="file_none">Fichier : Aucun</string>
+    <string name="title">Décompresseur de fichiers</string>
+    <string name="select_file_title">Sélectionnez un fichier compressé</string>
+    <string name="unsupported_format">Format non pris en charge : .%1$s</string>
+    <string name="select_file_first">Sélectionnez d\'abord un fichier</string>
+    <string name="unzip_success">Décompressé dans : %1$s</string>
+    <string name="unzip_error">Erreur lors de la décompression : %1$s</string>
+    <string name="file_selected">Fichier : %1$s</string>
+</resources>
+

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FFC107</color> <!-- Amarillo -->
+    <color name="primaryVariant">#FFB300</color> <!-- Amarillo más oscuro -->
+    <color name="secondary">#2196F3</color> <!-- Azul claro -->
+    <color name="secondaryVariant">#1976D2</color> <!-- Azul más oscuro -->
+    <color name="background">#FAFAFA</color> <!-- Fondo claro -->
+    <color name="surface">#FFFFFF</color> <!-- Superficies como tarjetas -->
+    <color name="onPrimary">#000000</color> <!-- Texto sobre amarillo -->
+    <color name="onSecondary">#FFFFFF</color> <!-- Texto sobre azul -->
+    <color name="onBackground">#000000</color>
+    <color name="onSurface">#000000</color>
+</resources>

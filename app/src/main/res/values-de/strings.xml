@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Entpacker</string>
+    <string name="select_file">Datei auswählen</string>
+    <string name="unzip">Entpacken</string>
+    <string name="file_none">Datei: Keine</string>
+    <string name="title">Datei-Entpacker</string>
+    <string name="select_file_title">Wähle eine komprimierte Datei aus</string>
+    <string name="unsupported_format">Format noch nicht unterstützt: .%1$s</string>
+    <string name="select_file_first">Bitte zuerst eine Datei auswählen</string>
+    <string name="unzip_success">Entpackt nach: %1$s</string>
+    <string name="unzip_error">Fehler beim Entpacken: %1$s</string>
+    <string name="file_selected">Datei: %1$s</string>
+</resources>

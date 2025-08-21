@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Descompresor</string>
+    <string name="select_file">Seleccionar archivo</string>
+    <string name="unzip">Descomprimir</string>
+    <string name="file_none">Archivo: Ninguno</string>
+    <string name="title">Descompresor de Archivos</string>
+    <string name="select_file_title">Selecciona un archivo comprimido</string>
+    <string name="unsupported_format">Formato aún no soportado: .%1$s</string>
+    <string name="select_file_first">Selecciona un archivo primero</string>
+    <string name="unzip_success">Descomprimido en: %1$s</string>
+    <string name="unzip_error">Error al descomprimir: %1$s</string>
+    <string name="file_selected">Archivo: %1$s</string>
+
+</resources>

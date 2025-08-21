@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Descompressor</string>
+    <string name="select_file">Selecciona un arxiu</string>
+    <string name="unzip">Descomprimir</string>
+    <string name="file_none">Arxiu: Cap</string>
+    <string name="title">Descompressor d\'arxius</string>
+    <string name="select_file_title">Selecciona un fitxer comprimit</string>
+    <string name="unsupported_format">Format encara no compatible: .%1$s</string>
+    <string name="select_file_first">Selecciona un fitxer primer</string>
+    <string name="unzip_success">Descomprimit a: %1$s</string>
+    <string name="unzip_error">Error en descomprimir: %1$s</string>
+    <string name="file_selected">Fitxer: %1$s</string>
+</resources>

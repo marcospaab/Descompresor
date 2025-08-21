@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deskonpresorea</string>
+    <string name="select_file">Fitxategia hautatu</string>
+    <string name="unzip">Deskonprimitu</string>
+    <string name="file_none">Fitxategia: Bat ere ez</string>
+    <string name="title">Fitxategi Deskonpresorea</string>
+    <string name="select_file_title">Hautatu artxibo konprimitu bat</string>
+    <string name="unsupported_format">Formatua oraindik ez da onartzen: .%1$s</string>
+    <string name="select_file_first">Lehenik eta behin artxibo bat hautatu</string>
+    <string name="unzip_success">Deskonprimitu da: %1$s</string>
+    <string name="unzip_error">Errorea deskonprimitzean: %1$s</string>
+    <string name="file_selected">Fitxategia: %1$s</string>
+</resources>
